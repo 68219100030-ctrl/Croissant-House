@@ -7,7 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1mOjrM6OghI5MIsP1pqJr50ZpXVKTAYOs
 """
 
-!pip install streamlit
+pip install streamlit
 
 # Commented out IPython magic to ensure Python compatibility.
 # %%writefile 003.py
