@@ -73,7 +73,7 @@ pip install streamlit
 # st.divider()
 # #การยืนยันคำสั่งซื้อ
 # if st.button("ยืนยันการสั่งซื้อ"):
-#   if name == " ":
+#   if name.strip() == "":
 #     st.error("กรุณากรอกชื่อผู้ซื้อ")
 #   else:
 #     st.success("สั่งซื้อเบเกอรี่เรียบร้อยแล้ว!")
@@ -81,7 +81,7 @@ pip install streamlit
 #  st.subheader("สรุปคำสั่งซื้อ")
 # 
 #     st.write("ชื่อผู้ซื้อ:",name)
-#     st.write("ประเภทเบเกอรี่:",ticket)
+#     st.write("ประเภทเบเกอรี่:",product)
 #     st.write("จำนวน:",quantity,"ชิ้น")
 #     st.write("ราคาต่อชิ้น:",price,"บาท")
 # 
